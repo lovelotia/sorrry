@@ -113,6 +113,7 @@ export default function GiftPage() {
               </motion.p>
 
               {/* Floating sparkles around gift */}
+              
               <motion.div
                 className="absolute -top-2 -right-2 text-lg"
                 animate={{
@@ -135,6 +136,10 @@ export default function GiftPage() {
               transition={{ duration: 1.2, ease: [0.25, 0.46, 0.45, 0.94] }}
               className="space-y-12"
             >
+              <audio autoPlay loop>
+        <source src="/audio/bg5.mp3" type="audio/mpeg" />
+       
+      </audio>
               <motion.div
                 initial={{ y: 50, opacity: 0, scale: 0.8 }}
                 animate={{ y: 0, opacity: 1, scale: 1 }}

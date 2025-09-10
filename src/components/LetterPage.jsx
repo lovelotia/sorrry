@@ -5,10 +5,16 @@ import { motion } from "framer-motion"
 export default function LetterPage({ setCurrentPage }) {
   const handleContinue = () => {
     setCurrentPage("hug")
+
   }
+  
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 py-8">
+       <audio autoPlay loop>
+        <source src="/audio/bg2.mp3" type="audio/mpeg" />
+       
+      </audio>
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
@@ -50,7 +56,7 @@ export default function LetterPage({ setCurrentPage }) {
                 <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-pink-50 to-purple-50">
                   {/* Save the photos with name like 1.jpg, 2.jpg ... and change the src to this - /images/${i}.jpg */}
                   <img
-                    src={`/images/1.jpg`}
+                    src={` /images/${i}.jpg`}
                     alt={`Beautiful memory ${i}`}
                     className="w-full h-36 object-cover"
                   />

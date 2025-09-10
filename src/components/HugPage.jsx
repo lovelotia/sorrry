@@ -39,6 +39,10 @@ export default function HugPage({ setCurrentPage }) {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 text-center relative overflow-hidden">
+      <audio autoPlay loop>
+        <source src="/audio/bg3.mp3" type="audio/mpeg" />
+       
+      </audio>
       {/* Floating cute elements */}
       <motion.div
         className="absolute top-16 right-12 text-2xl"
@@ -96,7 +100,7 @@ export default function HugPage({ setCurrentPage }) {
           transition={{ duration: 0.8, delay: 0.8 }}
           className="text-2xl text-pink-200 leading-relaxed"
         >
-        Ab mujj jise pyare se ldke ko kripy mafii di jyeee🥹
+        MaafiNaama🎀
         </motion.p>
         <motion.p
           initial={{ opacity: 0, y: 15 }}
@@ -104,7 +108,7 @@ export default function HugPage({ setCurrentPage }) {
           transition={{ duration: 0.8, delay: 1.1 }}
           className="text-xl text-purple-200 leading-relaxed"
         >
-        ek te sadi cutipie khij jndi bdi jldi🤭...ab hme maf krne k liye niche diya gya button dbaye!
+        To The Madam ji, kripya muj jaise pyare se ldke ko maafi di jaye. You are very very cute pyari si ldki with butifull eyes👀✨. Your are the best one ak jaisi aur koi ni...ek te sadi cutipie khij jndi bdi jldi🤭...Kindly grant me sorry me apka bhut dhanwadi hovanga.yours obediently LOVE😌...ab hme maf krne k liye niche diya gya button dbaye!
         </motion.p>
       </motion.div>
 

@@ -11,7 +11,7 @@ export default function ApologyPage({ setCurrentPage }) {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentText((prev) => (prev + 1) % texts.length)
-    }, 6000)
+    }, 3000)
     return () => clearInterval(interval)
   }, [])
 
@@ -21,6 +21,10 @@ export default function ApologyPage({ setCurrentPage }) {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 text-center">
+      <audio autoPlay loop>
+        <source src="/audio/bg4.mp3" type="audio/mpeg" />
+       
+      </audio>
       <motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
